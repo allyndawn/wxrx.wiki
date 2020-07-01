@@ -1,0 +1,1 @@
+The heart of the receiver is an [STM32 NUCLEO-F429ZI MCU](https://www.st.com/en/evaluation-tools/nucleo-f429zi.html) running [FreeRTOS](https://freertos.org/).
