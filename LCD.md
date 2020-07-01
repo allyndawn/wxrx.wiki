@@ -1,0 +1,1 @@
+The LCD is a [SparkFun LCD-14073](https://www.sparkfun.com/products/14073) 16 character, 2 line, RGB on black display. The MCU uses the LCD UART interface (UART7) to communicate with the peripheral (the peripheral does support other interfaces). The UART interface operates at 9600 baud with an 8-bit word length.
